@@ -1,0 +1,20 @@
+LEGADO CONSTRUTORA — SITE
+
+Como visualizar:
+1. Extraia o arquivo ZIP.
+2. Abra a pasta legado_construtora_site.
+3. Clique duas vezes em index.html para abrir no navegador.
+
+Como publicar:
+Envie o arquivo index.html e a pasta assets inteira para a hospedagem do seu domínio.
+Mantenha os nomes e a estrutura das pastas.
+
+O site já inclui:
+- Layout responsivo para celular e computador
+- Cores inspiradas na logo enviada
+- Vídeos enviados incorporados ao site
+- Links de WhatsApp e Instagram
+- Menu mobile e animações suaves
+
+Observação:
+O conteúdo institucional foi escrito de forma geral porque não foram enviados detalhes oficiais sobre serviços, endereço, diferenciais ou outros empreendimentos. Revise essas informações antes de publicar.
